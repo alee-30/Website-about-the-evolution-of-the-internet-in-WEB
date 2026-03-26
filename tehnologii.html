@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Tehnologiile moderne</title>
+    <link rel="stylesheet" href="stil.css">
+  <!--mesaj alert-->
+    <script>
+      function salut() {
+        alert("Mulțumim pentru interesul tău!");
+      }
+    </script>
+</head>
+
+<body class="bodyimg" background="imagini/tehnologii.jpeg">
+  <h2 align="center">Aplicații interactive și tehnologii moderne</h2>
+
+  <p align="center">
+    <big>Tehnologiile web moderne</big> permit utilizatorilor să interacționeze cu paginile în mod dinamic.<br>
+    Folosind JavaScript putem crea ferestre de <b>alertă</b>, cum este butonul de mai jos:
+  </p>
+
+  <center>
+   <button onclick="salut()"> Apasă aici :) </button>
+  </center>
+
+  <hr style="height:3px; border:none; box-shadow:0 2px 5px gray;">
+
+  <h3 align="center">Formular de test interactiv</h3>
+  <form action="#" method="post" enctype="multipart/form-data" align="center" class="formular">
+    Nume: <input type="text" name="nume"><br><br>
+    Alege sistemul de operare preferat:<br>
+    <input type="radio" name="os" value="windows"> Windows
+    <input type="radio" name="os" value="linux"> Linux
+    <input type="radio" name="os" value="mac"> MacOS<br><br>
+
+    Aplicații favorite:<br>
+    <input type="checkbox" name="app1"> YouTube
+    <input type="checkbox" name="app2"> Instagram
+    <input type="checkbox" name="app3"> TikTok<br><br>
+
+    Domeniul preferat:<br>
+    <select name="domeniu">
+      <option>Educație</option>
+      <option>Divertisment</option>
+      <option>Știri</option>
+      <option>IT</option>
+      <option>Jurnalism</option>
+      <option>Drept</option>
+      <option>Sport</option>
+      <option>Psihologie</option>
+    </select><br><br>
+
+    Trimite un fișier: <input type="file" name="fisier"><br><br>
+    <textarea name="mesaj" rows="4" cols="40" placeholder="Lasă un comentariu..."></textarea><br><br>
+
+    <input type="submit" value="Trimite">
+    <input type="reset" value="Resetează"><br><br>
+
+    <input type="image" src="imagini/send.png" alt="Trimite imagine" width="80">
+  </form>
+
+  <hr style="height:3px; border:none; box-shadow:0 2px 5px gray;">
+
+  <h3>Hartă interactivă</h3>
+  <img src="imagini/internet.jpeg" width="400" height="250" usemap="#mapa1">
+  <map name="mapa1">
+    <area shape="rect" coords="0,0,200,125" href="https://www.google.com" alt="Google">
+    <area shape="circle" coords="300,125,60" href="https://www.wikipedia.org" alt="Wikipedia">
+  </map>
+
+  <p align="center">
+    <a href="influenta.html">Pagina anterioară</a> |
+    <a href="index.html">Înapoi la început</a>
+  </p>
+
+</body>
+</html>
